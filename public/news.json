@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-05T19:52:26.675Z",
+  "updatedAt": "2026-12-06T05:48:53.141Z",
   "news": [
     {
-      "title": "EXCLUSIVE: Luxury Eyewear Label Ahlem Crosses to Paris’ Right Bank",
-      "description": "Luxury eyewear brand Ahlem has opened its second Paris store in the Marais, the third opening this quarter for the brand founded in 2014 by Ahlem Manai-Platt.",
-      "url": "https://wwd.com/accessories-news/eyewear/ahlem-eyewear-paris-second-store-opening-marais-1239481417/",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/ahlem-paris-marais-store-facade-courtesy.jpg",
-      "source": "WWD",
-      "publishedAt": "2026-12-04T19:51:58Z"
-    },
-    {
-      "title": "SpaceX Taps Vietnam As Global Manufacturing Hub for Starlink Equipment",
-      "description": "SpaceX already has a major factory in Texas pumping out satellite internet dishes, but this manufacturing deal could help Starlink expand globally.\nSpaceX plans to expand Starlink-related manufacturing in Vietnam, turning the country into a major hub for equi…",
-      "url": "https://uk.pcmag.com/networking/168896/spacex-taps-vietnam-as-global-manufacturing-hub-for-starlink-equipment",
-      "image": "https://sm.pcmag.com/pcmag_uk/news/s/spacex-tap/spacex-taps-vietnam-as-global-manufacturing-hub-for-starlink_epxs.jpg",
-      "source": "PCMag.com",
-      "publishedAt": "2026-12-04T19:51:03Z"
-    },
-    {
-      "title": "AMC Theatres Movie Experience For 2: 2x AMC Movie Tickets & Regular Popcorn from $20.70 & More",
-      "description": "Giftory offers AMC Movie Packages on sale listed below. \n \n*Available *w/ code MERRYMOVIES[LIST][*]AMC Tickets for 2 with 1 Popcorn [giftory.com] \n* Yellow Tickets (excludes CA, NY & NJ) \n*$20.70*...",
-      "url": "https://slickdeals.net/f/20476590-amc-theatres-movie-experience-for-2-2x-amc-movie-tickets-regular-popcorn-from-20-70-more",
-      "image": "https://slickdeals.net/attachment/3/4/2/9/3/0/8/450x450/22785114.thumb",
+      "title": "Under Armour Women's Fly-By 5\" Running Shorts (Halo Gray/Reflective) $11.18 + Free Shipping",
+      "description": "Under Armour [underarmour.com] has *Under Armour Women's Fly-By 5\" Running Shorts* (Halo Gray/Reflective) on sale for $27.97 - 50% off w/ code CYBER - 20% off w/ code EXTRA20 = *$11.18*. *Shipping is...",
+      "url": "https://slickdeals.net/f/20479401-under-armour-women-s-fly-by-5-running-shorts-halo-gray-reflective-11-18-free-shipping",
+      "image": "https://slickdeals.net/attachment/1/1/4/9/0/0/1/2/450x450/22792446.thumb",
       "source": "Slickdeals.net",
-      "publishedAt": "2026-12-04T19:50:26Z"
+      "publishedAt": "2026-12-05T05:48:38Z"
     },
     {
-      "title": "Walgreens Photo: 60% Off Wall Décor + Free Same-Day Pickup (Where Available)",
-      "description": "Walgreens Photo [walgreens.com] is offering *60% Off Wall Décor* when you apply promo code 26WALLS at checkout. \nSelect free same-day store pickup where available. \n* - Expiration Date: December 27,...",
-      "url": "https://slickdeals.net/f/20476575-walgreens-photo-60-off-wall-d-cor-free-same-day-pickup-where-available",
-      "image": "https://slickdeals.net/attachment/3/7/4/7/9/3/450x450/22785156.thumb",
+      "title": "Goodyear Men's Teton Outdoor Hiker Work Boots $22 @Walmart $22.49",
+      "description": "Free shipping with Walmart+ (30-day trial) or on $35+. \n \nhttps://www.walmart.com/ip/Goodye.../688281253",
+      "url": "https://slickdeals.net/f/20479392-goodyear-men-s-teton-outdoor-hiker-work-boots-22-walmart-22-49",
+      "image": "https://slickdeals.net/attachment/2/8/4/7/9/4/1/2/450x450/22792467.thumb",
       "source": "Slickdeals.net",
-      "publishedAt": "2026-12-04T19:50:04Z"
+      "publishedAt": "2026-12-05T05:47:15Z"
+    },
+    {
+      "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
+      "description": "Friday Links #48: Fresh Updates from the Web Ecosystem",
+      "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases",
+      "image": "https://substackcdn.com/image/fetch/$s_!IMMG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ecbbbf-6414-45fe-b9b1-1e40ed051c82_800x614.png",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-05T05:47:01Z"
+    },
+    {
+      "title": "mxhm11cr/WSM: 在 Windows 桌面上运行 macOS 应用程序，支持后台运行时和集成应用程序窗口。",
+      "description": "适用于 macOS 的 Windows 子系统，类似于 WSL，但适用于 macOS 应用程序。\nWSM 将 macOS 应用程序带到您的 Windows 桌面。它借鉴了 WSL 的便捷性，在后台管理一个虚拟化的 macOS 运行时环境，并将支持的应用程序与您的 Windows 应用程序一起显示在各自的窗口中。\n安装完成后，您可以通过 WSM 库添加应用程序，或者从文件资源管理器打开受支持的 Mac 安装程序。WSM 将应用程序窗口与 Windows 任务栏集成，提供“开始”菜单和桌面快捷方式，并提供共享剪贴板和…",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "image": "https://opengraph.githubassets.com/34ca6b123268c3c550c312ccee941c0a634fe91a971f273bbeb9f89f8dfa74a7/mxhm11cr/WSM",
+      "source": "Github.com",
+      "publishedAt": "2026-12-05T05:47:01Z"
     }
   ]
 }
