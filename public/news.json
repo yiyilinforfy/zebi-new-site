@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-08T23:05:46.922Z",
+  "updatedAt": "2026-12-09T09:39:08.369Z",
   "news": [
     {
-      "title": "MediaTek patent filing pairs TSMC and Intel packaging for AI chips",
-      "description": "MediaTek has proposed combining TSMC and Intel packaging technologies to make room for more compute dies in an AI processor. In a US patent application, the company describes moving high-bandwidth memory (HBM) onto the package substrate, freeing space on the …",
-      "url": "https://www.digitimes.com/news/a20261207VL229/mediatek-packaging-tsmc-intel-patent.html",
-      "image": "https://www.digitimes.com/newsshow/20261207VL229_files/1_2b.jpg",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-07T23:05:26Z"
+      "title": "İzmir to host Teknofest’s maritime edition in July",
+      "description": "Teknofest will bring its “Mavi Vatan” (Blue Homeland) maritime edition to Türkiye’s Aegean province of İzmir from July 1 to 4, 2027, with competitions in naval and underwater technology.",
+      "url": "https://www.hurriyetdailynews.com/izmir-to-host-teknofests-maritime-edition-in-july-230300",
+      "image": "https://image.hurimg.com/i/hurriyet/75/650x400/6b17cff80b0ee21195c69781.jpg",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-08T09:37:00Z"
     },
     {
-      "title": "Georgia Tech OC/DC Mock Draft",
-      "description": "Who should be Tech’s next coordinators?",
-      "url": "https://www.fromtherumbleseat.com/georgia-tech-football/37862/georgia-tech-oc-dc-mock-draft",
-      "image": "https://s.yimg.com/lo/mysterio/api/90cac970e2fc31c4f2b60d5a2e36cfffeda26d87a4f1f66e03c09f1ff52d245e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F129e8f8fd1b34819e0a73d3e0916e2d0.jpg",
-      "source": "Fromtherumbleseat.com",
-      "publishedAt": "2026-12-07T23:03:22Z"
-    },
-    {
-      "title": "Nasa unveils first images from Roman Space Telescope, captures 300m stars in Milky Way",
-      "description": "Nasa has unveiled initial images from the Nancy Grace Roman Space Telescope, highlighting its capability to explore the universe. This telescope aims to map cosmic structures, search for exoplanets, and investigate dark matter and dark energy. Its field of vi…",
-      "url": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136544462/136544462.jpg",
+      "title": "Kareena Kapoor wishes ‘gorgeous’ mother-in-law Sharmila Tagore on her 82nd birthday; Malaika Arora reacts",
+      "description": "Kareena Kapoor Khan honored her mother-in-law, Sharmila Tagore, on her 82nd birthday with a touching online tribute. Sharing a throwback picture from Sharmila's early days as a celebrated actress, Kareena highlighted her mother-in-law's significant impact on …",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kareena-kapoor-wishes-gorgeous-mother-in-law-sharmila-tagore-on-her-82nd-birthday-malaika-arora-reacts/articleshow/136555145.cms",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136555282/136555282.jpg",
       "source": "The Times of India",
-      "publishedAt": "2026-12-07T23:02:09Z"
+      "publishedAt": "2026-12-08T09:34:08Z"
     },
     {
-      "title": "Want to replay your own dreams? Generative AI can help | CNN",
-      "description": "If you feel the urge to look into your own subconscious, you can turn to generative AI for a dream transcription. But look out for videos trying take creative license.",
-      "url": "https://www.cnn.com/2026/12/07/health/reconstructing-dreams-generative-ai-wellness-cec",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/david-s-dream-00-00-00-00-still005.jpg?c=original",
-      "source": "CNN",
-      "publishedAt": "2026-12-07T23:02:03Z"
+      "title": "HiCCUP raises $42M to help brands sell in more than 30 countries",
+      "description": "Istanbul-born HiCCUP has raised $42M led by Balderton and Bek Ventures to expand its cross-border commerce platform, now at $100M annualised GMV.",
+      "url": "https://thenextweb.com/news/hiccup-42m-balderton-cross-border-commerce",
+      "image": "https://media.thenextweb.com/2026/12/hiccup-team-rooftop-group-photo.jpg",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-08T09:32:57Z"
+    },
+    {
+      "title": "Jeff Bezos owns three homes on Miami's ‘Billionaire Bunker’, now a $45 million mansion goes on sale near Amazon founder’s Golden Beach estate",
+      "description": "A stunning mansion is now up for grabs in Golden Beach, with a staggering price tag of $45 million. This impressive residence boasts seven spacious bedrooms and an expansive 8,000 square feet of luxurious living area. Highlights include a heated pool and a st…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-owns-three-homes-on-miamis-billionaire-bunker-now-a-45-million-mansion-goes-on-sale-near-amazon-founders-golden-beach-estate/articleshow/136555328.cms",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136555374/136555374.jpg",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-08T09:31:24Z"
     }
   ]
 }
