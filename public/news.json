@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-26T04:36:42.378Z",
+  "updatedAt": "2026-12-26T17:18:35.961Z",
   "news": [
     {
-      "title": "Is this Australia's most decorated house? Christmas lights display stuns as families drive from all over to witness incredible spectacle",
-      "description": "The eye-catching display features an enormous inflatable Santa towering above the property, a brightly illuminated nativity scene and colourful Christmas characters.",
-      "url": "https://www.dailymail.com/news/article-16393667/australia-christmas-lights-sydney-house.html",
-      "image": "https://i.dailymail.com/1s/2026/12/25/04/113275229-0-image-m-23_1798172652313.jpg",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-25T04:33:25Z"
-    },
-    {
-      "title": "Aries Horoscope Today, December 26, 2026: Focus on priorities and avoid unnecessary commitments",
-      "description": "Family matters and domestic tasks may shape the day, making it important to preserve moments of rest. Encouraging conversations can bring loved ones closer, especially when work notifications are kept in check. Students may benefit from revisiting difficult m…",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/aries-horoscope-today-december-26-2026-focus-on-priorities-and-avoid-unnecessary-commitments/articleshow/137032411.cms",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137032435/137032435.jpg",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-25T04:26:58Z"
-    },
-    {
-      "title": "Show HN: Quarry – an open-source native database client with an AI helper",
-      "description": "Article URL: https://github.com/Dipendra-creator/quarry\nComments URL: https://news.ycombinator.com/item?id=51046113\nPoints: 1\n# Comments: 0",
-      "url": "https://github.com/Dipendra-creator/quarry",
-      "image": "https://opengraph.githubassets.com/6770a56cb8fe7bd9601d3ce2a515676a2d33c367c97ababd0c5a377da79925ed/Dipendra-creator/quarry",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "description": "A fast and beautiful looking text editor for macOS - ErikHellman/kiri",
+      "url": "https://github.com/ErikHellman/kiri",
+      "image": "https://repository-images.githubusercontent.com/1465322882/eaa5b9f5-f16a-455f-83b5-6bbfa5156651",
       "source": "Github.com",
-      "publishedAt": "2026-12-25T04:24:18Z"
+      "publishedAt": "2026-12-25T17:15:56Z"
     },
     {
-      "title": "My Life a Movie, My Life a YTP",
-      "description": "On July 28, 2020, American Tiktok user @rad_cool_bad created and edited a video in which the phrase \"My Life a Movie, My Life a Youtube Poop\" originated. A",
-      "url": "https://knowyourmeme.com/memes/my-life-a-movie-my-life-a-ytp",
-      "image": "https://i.kym-cdn.com/entries/icons/original/000/058/020/IMG_1373.jpeg",
-      "source": "Knowyourmeme.com",
-      "publishedAt": "2026-12-25T04:20:21Z"
+      "title": "Seven Ravens who could be playing their final home games in Baltimore",
+      "description": "Marlon Humphrey and Calais Campbell are among seven Ravens who could be approaching their final appearances at M&T Bank Stadium",
+      "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/25/ravens-seven-players-final-home-games-baltimore-2027-free-agency/93377763007/",
+      "image": "https://s.yimg.com/lo/mysterio/api/9a0b1dbb40bd49e6845db3dda72a5e57ad0e8046c35fd4efe6258ad1e8c6dff0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbaltimore_ravens_wire_usa_today_sports_articles_532%2F0f7c147675474c372a94fabca7159ee0.jpg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-25T17:15:21Z"
+    },
+    {
+      "title": "Hull City vs. Liverpool: Premier League 2026-27 Preview & Team News",
+      "description": "Liverpool travel to Hull for a Boxing Day fixture possibly impacted by illness in the Liverpool camp",
+      "url": "https://liverpooloffside.sbnation.com/liverpool-fc-match-coverage/86083/hull-city-vs-liverpool-premier-league-2026-27-preview-team-news",
+      "image": "https://s.yimg.com/lo/mysterio/api/bfeb5fd2518425252c1dd32d329aaf3a995e6c26ed79c07186c2d2b16c079e73/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe6c74ac08ae8f3a8bdf442e7a0458230.jpg",
+      "source": "SB Nation",
+      "publishedAt": "2026-12-25T17:13:37Z"
+    },
+    {
+      "title": "For Gaza’s tiny Christian community, Christmas is little more than a memory",
+      "description": "Christians in Gaza mark the fourth Christmas since the genocide began with minimal celebrations, hoping for peace.",
+      "url": "https://mondoweiss.net/2026/12/for-gazas-tiny-christian-community-christmas-is-little-more-than-a-memory/",
+      "image": "https://mondoweiss.net/wp-content/uploads/2026/12/DSC3743-scaled.jpg",
+      "source": "Mondoweiss",
+      "publishedAt": "2026-12-25T17:11:48Z"
     }
   ]
 }
